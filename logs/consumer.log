@@ -1,0 +1,19 @@
+2026-11-19 11:23:59,117 [INFO] consumer: Consuming from 'student-topic' as group 'practice-group' (bootstrap=localhost:9092,localhost:9094,localhost:9095)
+2026-11-19 11:24:03,556 [INFO] consumer: Interrupted by user
+2026-11-19 11:24:03,557 [INFO] consumer: Consumer closed, messages read: 0, skipped (bad): 0
+2026-12-01 14:29:39,114 [INFO] consumer: Consuming from 'student-topic' as group 'practice-group' (bootstrap=localhost:9092,localhost:9094,localhost:9095)
+2026-12-01 14:29:39,186 [INFO] consumer: Assigned partitions: [0, 1, 2]
+2026-12-01 14:29:39,739 [INFO] httpx2: HTTP Request: GET http://localhost:8081/associations/resources/-/student-topic?resourceType=topic&associationType=value "HTTP/1.1 404 Not Found"
+2026-12-01 14:29:39,746 [INFO] httpx2: HTTP Request: GET http://localhost:8081/schemas/ids/1?subject=student-topic-value "HTTP/1.1 200 OK"
+2026-12-01 14:29:39,748 [INFO] consumer: Received partition=2 offset=0 key=1 value={'id': 1, 'name': 'user-1', 'email': None, 'created_at': 1796117379127}
+2026-12-01 14:29:39,758 [INFO] consumer: Received partition=1 offset=0 key=2 value={'id': 2, 'name': 'user-2', 'email': 'user2@example.com', 'created_at': 1796117379656}
+2026-12-01 14:29:40,172 [INFO] consumer: Received partition=1 offset=1 key=3 value={'id': 3, 'name': 'user-3', 'email': None, 'created_at': 1796117380160}
+2026-12-01 14:29:40,675 [INFO] consumer: Received partition=1 offset=2 key=4 value={'id': 4, 'name': 'user-4', 'email': 'user4@example.com', 'created_at': 1796117380666}
+2026-12-01 14:29:41,182 [INFO] consumer: Received partition=1 offset=3 key=5 value={'id': 5, 'name': 'user-5', 'email': None, 'created_at': 1796117381172}
+2026-12-01 14:29:41,692 [INFO] consumer: Received partition=1 offset=4 key=6 value={'id': 6, 'name': 'user-6', 'email': 'user6@example.com', 'created_at': 1796117381676}
+2026-12-01 14:29:42,203 [INFO] consumer: Received partition=0 offset=0 key=7 value={'id': 7, 'name': 'user-7', 'email': None, 'created_at': 1796117382181}
+2026-12-01 14:29:42,704 [INFO] consumer: Received partition=2 offset=1 key=8 value={'id': 8, 'name': 'user-8', 'email': 'user8@example.com', 'created_at': 1796117382686}
+2026-12-01 14:29:43,209 [INFO] consumer: Received partition=0 offset=1 key=9 value={'id': 9, 'name': 'user-9', 'email': None, 'created_at': 1796117383190}
+2026-12-01 14:29:43,712 [INFO] consumer: Received partition=0 offset=2 key=10 value={'id': 10, 'name': 'user-10', 'email': 'user10@example.com', 'created_at': 1796117383694}
+2026-12-01 14:30:04,038 [INFO] consumer: No messages for 20 s, stopping
+2026-12-01 14:30:04,054 [INFO] consumer: Consumer closed, messages read: 10, skipped (bad): 0

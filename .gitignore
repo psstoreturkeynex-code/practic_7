@@ -1,0 +1,11 @@
+# Локальные секреты
+.env
+
+# Временные файлы Python и ОС
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Выходные данные NiFi генерируются во время работы
+nifi/output/*
+!nifi/output/.gitkeep

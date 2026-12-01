@@ -1,0 +1,10 @@
+total 48
+drwxrwxr-x@ 9 kaspi  staff  288 Dec  1 14:29 .
+drwxrwxr-x@ 6 kaspi  staff  192 Dec  1 14:00 ..
+-rw-rw-r--@ 1 kaspi  staff    0 Nov 20 12:08 .gitkeep
+-rw-r--r--  1 kaspi  staff  293 Dec  1 14:29 users-20261201-092940-760-1.json
+-rw-r--r--  1 kaspi  staff   89 Dec  1 14:29 users-20261201-092940-762-2.json
+-rw-r--r--  1 kaspi  staff  191 Dec  1 14:29 users-20261201-092941-785-1.json
+-rw-r--r--  1 kaspi  staff  104 Dec  1 14:29 users-20261201-092942-807-2.json
+-rw-r--r--  1 kaspi  staff   89 Dec  1 14:29 users-20261201-092942-808-0.json
+-rw-r--r--  1 kaspi  staff  194 Dec  1 14:29 users-20261201-092943-819-0.json

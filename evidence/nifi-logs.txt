@@ -1,0 +1,54 @@
+	org.apache.nifi.processors.kafka.pubsub.PublishKafkaRecord_2_6
+	org.apache.nifi.processors.kafka.pubsub.PublishKafkaRecord_1_0
+	org.apache.nifi.processors.kafka.pubsub.ConsumeKafkaRecord_1_0
+	org.apache.nifi.processors.kafka.pubsub.ConsumeKafkaRecord_2_0
+	org.apache.nifi.processors.standard.PutFile
+	org.apache.nifi.processors.standard.LogAttribute
+	org.apache.nifi.processors.kafka.pubsub.ConsumeKafkaRecord_2_6
+	org.apache.nifi.processors.kafka.pubsub.PublishKafkaRecord_2_0
+2026-12-01 09:29:06,592 INFO [NiFi Web Server-24] o.a.nifi.groups.StandardProcessGroup ConsumeKafkaRecord_2_6[id=30efb919-01a2-1000-0443-89afb9d85527] added to StandardProcessGroup[identifier=30efb852-01a2-1000-ec3a-0e01f93729f8,name=kafka-integration]
+2026-12-01 09:29:06,625 INFO [NiFi Web Server-24] o.a.nifi.groups.StandardProcessGroup PutFile[id=30efb940-01a2-1000-5edf-035a301250a9] added to StandardProcessGroup[identifier=30efb852-01a2-1000-ec3a-0e01f93729f8,name=kafka-integration]
+2026-12-01 09:29:06,634 INFO [NiFi Web Server-25] o.a.nifi.groups.StandardProcessGroup LogAttribute[id=30efb94a-01a2-1000-16f4-0ec5a031b984] added to StandardProcessGroup[identifier=30efb852-01a2-1000-ec3a-0e01f93729f8,name=kafka-integration]
+2026-12-01 09:29:06,644 INFO [NiFi Web Server-24] o.a.nifi.groups.StandardProcessGroup PublishKafkaRecord_2_6[id=30efb954-01a2-1000-640a-475fbe1c9769] added to StandardProcessGroup[identifier=30efb852-01a2-1000-ec3a-0e01f93729f8,name=kafka-integration]
+2026-12-01 09:29:06,667 INFO [NiFi Web Server-25] o.a.nifi.groups.StandardProcessGroup PutFile[id=30efb96a-01a2-1000-65ec-be4a78d7d735] added to StandardProcessGroup[identifier=30efb852-01a2-1000-ec3a-0e01f93729f8,name=kafka-integration]
+2026-12-01 09:29:06,674 INFO [NiFi Web Server-24] o.a.nifi.groups.StandardProcessGroup LogAttribute[id=30efb972-01a2-1000-a097-e96a26932b3b] added to StandardProcessGroup[identifier=30efb852-01a2-1000-ec3a-0e01f93729f8,name=kafka-integration]
+2026-12-01 09:29:08,851 INFO [NiFi Web Server-24] o.a.n.c.s.StandardProcessScheduler Starting ConsumeKafkaRecord_2_6[id=30efb919-01a2-1000-0443-89afb9d85527]
+2026-12-01 09:29:08,851 INFO [NiFi Web Server-24] o.a.n.controller.StandardProcessorNode Starting ConsumeKafkaRecord_2_6[id=30efb919-01a2-1000-0443-89afb9d85527]
+2026-12-01 09:29:08,853 INFO [NiFi Web Server-24] o.a.n.c.s.StandardProcessScheduler Starting PutFile[id=30efb96a-01a2-1000-65ec-be4a78d7d735]
+2026-12-01 09:29:08,853 INFO [NiFi Web Server-24] o.a.n.controller.StandardProcessorNode Starting PutFile[id=30efb96a-01a2-1000-65ec-be4a78d7d735]
+2026-12-01 09:29:08,854 INFO [NiFi Web Server-24] o.a.n.c.s.StandardProcessScheduler Starting PutFile[id=30efb940-01a2-1000-5edf-035a301250a9]
+2026-12-01 09:29:08,854 INFO [NiFi Web Server-24] o.a.n.controller.StandardProcessorNode Starting PutFile[id=30efb940-01a2-1000-5edf-035a301250a9]
+2026-12-01 09:29:08,854 INFO [NiFi Web Server-24] o.a.n.c.s.StandardProcessScheduler Starting LogAttribute[id=30efb94a-01a2-1000-16f4-0ec5a031b984]
+2026-12-01 09:29:08,854 INFO [NiFi Web Server-24] o.a.n.controller.StandardProcessorNode Starting LogAttribute[id=30efb94a-01a2-1000-16f4-0ec5a031b984]
+2026-12-01 09:29:08,855 INFO [NiFi Web Server-24] o.a.n.c.s.StandardProcessScheduler Starting LogAttribute[id=30efb972-01a2-1000-a097-e96a26932b3b]
+2026-12-01 09:29:08,855 INFO [NiFi Web Server-24] o.a.n.controller.StandardProcessorNode Starting LogAttribute[id=30efb972-01a2-1000-a097-e96a26932b3b]
+2026-12-01 09:29:08,855 INFO [NiFi Web Server-24] o.a.n.c.s.StandardProcessScheduler Starting PublishKafkaRecord_2_6[id=30efb954-01a2-1000-640a-475fbe1c9769]
+2026-12-01 09:29:08,855 INFO [NiFi Web Server-24] o.a.n.controller.StandardProcessorNode Starting PublishKafkaRecord_2_6[id=30efb954-01a2-1000-640a-475fbe1c9769]
+2026-12-01 09:29:08,861 INFO [Timer-Driven Process Thread-4] o.a.n.c.s.TimerDrivenSchedulingAgent Scheduled LogAttribute[id=30efb972-01a2-1000-a097-e96a26932b3b] to run with 1 threads
+2026-12-01 09:29:08,861 INFO [Timer-Driven Process Thread-6] o.a.n.c.s.TimerDrivenSchedulingAgent Scheduled PutFile[id=30efb96a-01a2-1000-65ec-be4a78d7d735] to run with 1 threads
+2026-12-01 09:29:08,861 INFO [Timer-Driven Process Thread-10] o.a.n.c.s.TimerDrivenSchedulingAgent Scheduled PublishKafkaRecord_2_6[id=30efb954-01a2-1000-640a-475fbe1c9769] to run with 1 threads
+2026-12-01 09:29:08,861 INFO [Timer-Driven Process Thread-7] o.a.n.c.s.TimerDrivenSchedulingAgent Scheduled PutFile[id=30efb940-01a2-1000-5edf-035a301250a9] to run with 1 threads
+2026-12-01 09:29:08,861 INFO [Timer-Driven Process Thread-3] o.a.n.c.s.TimerDrivenSchedulingAgent Scheduled LogAttribute[id=30efb94a-01a2-1000-16f4-0ec5a031b984] to run with 1 threads
+2026-12-01 09:29:08,861 INFO [Timer-Driven Process Thread-8] o.a.n.c.s.TimerDrivenSchedulingAgent Scheduled ConsumeKafkaRecord_2_6[id=30efb919-01a2-1000-0443-89afb9d85527] to run with 1 threads
+2026-12-01 09:29:40,768 INFO [Timer-Driven Process Thread-6] o.a.n.processors.standard.LogAttribute LogAttribute[id=30efb94a-01a2-1000-16f4-0ec5a031b984] logging for flow file StandardFlowFileRecord[uuid=c9324c8e-b1f3-4c32-b7eb-711ae8bdc1a4,claim=StandardContentClaim [resourceClaim=StandardResourceClaim[id=1796117380719-1, container=default, section=1], offset=0, length=293],offset=0,name=c07ee2c6-31c8-4747-9656-0f97d599702c,size=293]
+Key: 'kafka.topic'
+  "id" : 2,
+  "id" : 3,
+  "id" : 4,
+2026-12-01 09:29:40,769 INFO [Timer-Driven Process Thread-6] o.a.n.processors.standard.LogAttribute LogAttribute[id=30efb94a-01a2-1000-16f4-0ec5a031b984] logging for flow file StandardFlowFileRecord[uuid=bed357f7-c336-4fd9-8682-f540f84b3e9c,claim=StandardContentClaim [resourceClaim=StandardResourceClaim[id=1796117380723-2, container=default, section=2], offset=0, length=89],offset=0,name=53090530-cf1b-40a3-b302-da25878947e4,size=89]
+Key: 'kafka.topic'
+  "id" : 1,
+2026-12-01 09:29:41,783 INFO [Timer-Driven Process Thread-5] o.a.n.processors.standard.LogAttribute LogAttribute[id=30efb94a-01a2-1000-16f4-0ec5a031b984] logging for flow file StandardFlowFileRecord[uuid=402f778f-3174-4ab8-88c6-d562e7a21ce4,claim=StandardContentClaim [resourceClaim=StandardResourceClaim[id=1796117380719-1, container=default, section=1], offset=293, length=191],offset=0,name=73b6971f-e834-4b83-b4fa-84628e98cd63,size=191]
+Key: 'kafka.topic'
+  "id" : 5,
+  "id" : 6,
+2026-12-01 09:29:42,805 INFO [Timer-Driven Process Thread-3] o.a.n.processors.standard.LogAttribute LogAttribute[id=30efb94a-01a2-1000-16f4-0ec5a031b984] logging for flow file StandardFlowFileRecord[uuid=3ff333a5-400c-420d-9189-a22e2c77e2b7,claim=StandardContentClaim [resourceClaim=StandardResourceClaim[id=1796117380719-1, container=default, section=1], offset=484, length=104],offset=0,name=f1a8b017-fcef-4375-92de-28671abcdf4b,size=104]
+Key: 'kafka.topic'
+  "id" : 8,
+2026-12-01 09:29:42,806 INFO [Timer-Driven Process Thread-3] o.a.n.processors.standard.LogAttribute LogAttribute[id=30efb94a-01a2-1000-16f4-0ec5a031b984] logging for flow file StandardFlowFileRecord[uuid=14e753ce-7c67-4e1e-9ede-26d480e73c4c,claim=StandardContentClaim [resourceClaim=StandardResourceClaim[id=1796117380723-2, container=default, section=2], offset=89, length=89],offset=0,name=6bc91c0f-2915-4d21-9afc-3924eafae83d,size=89]
+Key: 'kafka.topic'
+  "id" : 7,
+2026-12-01 09:29:43,827 INFO [Timer-Driven Process Thread-10] o.a.n.processors.standard.LogAttribute LogAttribute[id=30efb94a-01a2-1000-16f4-0ec5a031b984] logging for flow file StandardFlowFileRecord[uuid=6ad8a66b-6178-4076-9310-f867f5414b10,claim=StandardContentClaim [resourceClaim=StandardResourceClaim[id=1796117380719-1, container=default, section=1], offset=588, length=194],offset=0,name=89e0caa9-2db7-4fdd-8e3c-4201e5544ac5,size=194]
+Key: 'kafka.topic'
+  "id" : 9,
+  "id" : 10,
